@@ -3,7 +3,7 @@
 | 1 | علم | intellect → voortgang → vasthouden | weten | know | bilmek |
 | 2 | عمل | intellect → vasthouden → voortgang | doen | act | yapmak |
 | 3 | قول | gedachte → zien → voortgang | zeggen | say | söylemek |
-| 4 | قالوا | gedachte → zien → voortgang → zien | zij zeiden | they said | dediler |
+| 4 | قالوا | gedachte → zien → voortgang → het | zij zeiden | they said | dediler |
 | 5 | قوم | gedachte → zien → vasthouden | volk | people | kavim |
 | 6 | نزل | verborgen → zien → voortgang | neerzenden | reveal | indirmek |
 | 7 | أنزلنا | het → verborgen → zien → voortgang → vasthouden | wij zonden neer | we revealed | indirdik |
