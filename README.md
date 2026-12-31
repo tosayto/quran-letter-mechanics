@@ -1,17 +1,17 @@
-# Quran Mechanical Top 100 (Pure 18‑Letter Mechanica)
+# Quran Mechanical Top 100 (Mechanische analyse van Koranletters)
 
-Dit project bevat een volledige mechanische ontleding van de 100 meest voorkomende Qur'an‑woorden, gebaseerd op **exact 18 letters** uit de dataset "Harflrin-Anlami-Hafif.txt".
+Dit project beschrijft de mechanische ontleding van de 100 meest voorkomende woorden in de **Koran**, op basis van **18 kernletters uit het Arabische schrift van de Koran** en hun gelijkwaardige Koranletters binnen de LOS-werkhypothese. De oorspronkelijke dataset heet "Harflrin-Anlami-Hafif.txt".
 
 Er wordt uitsluitend gewerkt met:
-- de 18 letterfuncties uit de dataset (geen toevoegingen)
+- de 18 bevestigde kernfuncties en de vastgelegde gelijkwaardigheid tussen Koranletters (geen nieuwe betekenissen)
 - pure mechanische kettingen (letter → functie)
 - geen grammatica, geen interpretatie, geen semantiek
 
-De top‑100 is volledig **herberekend** volgens deze strikte mechanische regels.
+De top‑100 is volgens de projectbeschrijving eerder herberekend met de 18 kernfuncties. De gelijkwaardigheidsgroepen zijn nu in deze README gedocumenteerd; de top‑100 is hiervoor niet opnieuw berekend.
 
 ---
 
-## 18 Letters (Gestandaardiseerde Kernfuncties)
+## 18 kernletters van de Koran (gestandaardiseerde kernfuncties)
 
 De volgende waarden zijn door de auteur letter voor letter gecontroleerd en bevestigd. Meerdere uitdrukkingen bij één letter zijn bewust behouden.
 
@@ -36,13 +36,13 @@ De volgende waarden zijn door de auteur letter voor letter gecontroleerd en beve
 | ط | druk | baskı | pressure |
 | ر | kijken | bakmak | to look |
 
-Deze 18 vormen de **mechanische basis** van alle woordontledingen.
+Deze 18 Koranletters vormen de **mechanische kernbasis** van de woordontledingen. De hieronder genoemde gelijkwaardige Koranletters zijn aanvullende schrifttekens die binnen deze hypothese dezelfde functie delen.
 
 ---
 
-## Gelijkwaardige Arabische letters
+## Gelijkwaardige Koranletters (Arabisch schrift)
 
-De volgende letters delen binnen deze werkhypothese dezelfde letterwaarde. De bestaande betekenissen van de 18 kernletters blijven ongewijzigd.
+De volgende **letters uit het Arabische schrift van de Koran** delen binnen deze LOS-werkhypothese dezelfde mechanische letterwaarde. Het zijn afzonderlijke letters, geen identieke schrifttekens. De betekenissen van de 18 kernletters blijven ongewijzigd.
 
 - د = ذ
 - ص = ض
@@ -61,7 +61,7 @@ De volgende letters delen binnen deze werkhypothese dezelfde letterwaarde. De be
   → De volledig herberekende top‑100 woorden, volgens pure 18‑letter mechanica.
 
 - `data/Harflerin-Anlami.txt`  
-  → De exacte 18 letters uit jouw dataset, zonder toevoegingen.
+  → De 18 kernletters uit de oorspronkelijke dataset; de gelijkwaardigheidsgroepen staan apart in deze README.
 
 ---
 
@@ -103,6 +103,6 @@ Het resultaat is een **mechanisch woordenboek** dat direct toepasbaar is in UCF�
 
 ## Status
 
-Deze README bevat de 18 eerder bevestigde NL/TR/EN-kernwaarden en uitsluitend de toegevoegde gelijkwaardigheidsgroepen. De betekenissen, top‑100 tabel en datasetbestanden zijn niet gewijzigd of opnieuw berekend.
+Deze README benoemt nu expliciet dat het om **Koranletters** gaat: 18 bevestigde kernletters met NL/TR/EN-betekenissen en 8 gelijkwaardigheidsgroepen van Arabische Koranletters. Geen letterbetekenissen gewijzigd. De top‑100 tabel en datasetbestanden zijn niet gewijzigd of opnieuw berekend.
 
 Author:tosayto
