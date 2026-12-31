@@ -40,6 +40,21 @@ Deze 18 vormen de **mechanische basis** van alle woordontledingen.
 
 ---
 
+## Gelijkwaardige Arabische letters
+
+De volgende letters delen binnen deze werkhypothese dezelfde letterwaarde. De bestaande betekenissen van de 18 kernletters blijven ongewijzigd.
+
+- د = ذ
+- ص = ض
+- س = ش
+- ب = ت = ث
+- ط = ظ
+- ر = ز
+- ع = غ
+- ح = خ = ج
+
+---
+
 ## Bestandsoverzicht
 
 - `data/top100-words-table.md`  
@@ -88,27 +103,6 @@ Het resultaat is een **mechanisch woordenboek** dat direct toepasbaar is in UCF�
 
 ## Status
 
-Deze README is bijgewerkt met de 18 door de auteur bevestigde letterwaarden in Nederlands, Turks en Engels. De top‑100 tabel en de datasetbestanden zijn niet in deze bewerking gewijzigd of opnieuw berekend.
+Deze README bevat de 18 eerder bevestigde NL/TR/EN-kernwaarden en uitsluitend de toegevoegde gelijkwaardigheidsgroepen. De betekenissen, top‑100 tabel en datasetbestanden zijn niet gewijzigd of opnieuw berekend.
 
 Author:tosayto
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
